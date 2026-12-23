@@ -1,0 +1,9 @@
+[contract]
+id = "robonix/service/chassis_arbiter/status"
+version = "1"
+kind = "service"
+idl = "chassis_arbiter_control/srv/ArbiterStatus.srv"
+description = "Report the current chassis command owner, lease age, latest command, per-source drop counts, and the configured source-to-topic map."
+
+[mode]
+type = "rpc"
