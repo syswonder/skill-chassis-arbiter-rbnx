@@ -1,0 +1,20 @@
+manifestVersion: 1
+
+package:
+  name: robonix.service.chassis_arbiter
+  version: 0.1.0
+  description: Generic single-owner chassis velocity arbiter with manifest-configured command sources (first-come-first-served).
+  license: Apache-2.0
+  tags: [service, chassis, arbitration, safety, cmd_vel]
+  maintainers:
+    - wxf0705186 <wxf0705186@users.noreply.github.com>
+
+build: bash scripts/build.sh
+start: bash scripts/start.sh
+
+capabilities:
+  - name: robonix/service/chassis_arbiter/status
+    transport: mcp
+    path: capabilities/status.v1.toml
+
+depends: []
